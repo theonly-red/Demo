@@ -1,0 +1,1 @@
+{"cleanUrls":true,"rewrites":[{"source":"/site-data.json","destination":"/api/site-data"}]}
